@@ -1,0 +1,73 @@
+name: Build Android APK
+
+# 푸시하거나 수동 실행(Actions 탭 → Run workflow)하면 APK를 빌드해
+# 아티팩트로 올립니다. 폰에서 Actions 실행 결과를 열어 APK를 내려받아 설치하세요.
+on:
+  push:
+    branches: [ "**" ]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build-tools
+        run: sdkmanager "platform-tools" "build-tools;34.0.0" "platforms;android-34"
+
+      - name: Download Godot 4.3 + export templates
+        run: |
+          set -e
+          VER=4.3-stable
+          curl -fLo godot.zip https://github.com/godotengine/godot/releases/download/${VER}/Godot_v${VER}_linux.x86_64.zip
+          unzip -q godot.zip
+          chmod +x Godot_v${VER}_linux.x86_64
+          curl -fLo templates.tpz https://github.com/godotengine/godot/releases/download/${VER}/Godot_v${VER}_export_templates.tpz
+          mkdir -p ~/.local/share/godot/export_templates/4.3.stable
+          unzip -q templates.tpz
+          mv templates/* ~/.local/share/godot/export_templates/4.3.stable/
+
+      - name: Create debug keystore
+        run: |
+          keytool -genkeypair -v -keystore debug.keystore -storepass android \
+            -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 \
+            -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+
+      - name: Configure Godot editor settings (SDK + keystore)
+        run: |
+          mkdir -p ~/.config/godot
+          cat > ~/.config/godot/editor_settings-4.3.tres <<EOF
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/android_sdk_path = "${ANDROID_SDK_ROOT}"
+          export/android/debug_keystore = "$(pwd)/debug.keystore"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          EOF
+
+      - name: Import project
+        run: timeout 120 ./Godot_v4.3-stable_linux.x86_64 --headless --import . || true
+
+      - name: Export APK
+        run: |
+          mkdir -p build
+          ./Godot_v4.3-stable_linux.x86_64 --headless --export-debug "Android" build/LifeGame.apk
+          ls -la build/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LifeGame-APK
+          path: build/LifeGame.apk
+          if-no-files-found: error

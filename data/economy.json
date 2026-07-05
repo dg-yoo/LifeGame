@@ -1,0 +1,23 @@
+{
+  "_comment": "Economy.gd가 사용. 각 commodity 가격은 base_price를 중심으로 평균회귀 랜덤워크. 분기마다 trend 하나가 선택되어 영향받는 카테고리의 '중심치'를 끌어올리거나 내림(중심치 이동). volatility=일일 변동폭.",
+  "config": {
+    "day_volatility": 0.05,
+    "mean_reversion": 0.08,
+    "center_drift_per_quarter": 0.35,
+    "min_price_ratio": 0.3,
+    "max_price_ratio": 4.0,
+    "days_per_quarter": 90
+  },
+  "trends": [
+    { "id": "war",        "name": "전쟁 발발",       "desc": "무기·광물 수요 폭등!",          "up": ["iron_ore", "coal", "mythril"], "down": ["wheat", "tomato"], "strength": 0.6 },
+    { "id": "harvest",    "name": "대풍년",          "desc": "농작물이 넘쳐 가격 하락.",       "up": [], "down": ["wheat", "tomato", "pumpkin"], "strength": 0.5 },
+    { "id": "famine",     "name": "흉년",            "desc": "식량난으로 작물 가격 급등!",     "up": ["wheat", "tomato", "pumpkin", "golden_crop"], "down": [], "strength": 0.7 },
+    { "id": "magic_boom", "name": "마법 유행",       "desc": "마력 가루 수요 증가.",           "up": ["magic_dust", "mythril"], "down": [], "strength": 0.5 },
+    { "id": "mine_find",  "name": "대형 광맥 발견",  "desc": "광물 공급 과잉으로 가격 하락.",  "up": [], "down": ["iron_ore", "coal", "mythril"], "strength": 0.55 },
+    { "id": "festival",   "name": "축제 시즌",       "desc": "음식·사치품 수요 증가.",         "up": ["pumpkin", "leather"], "down": [], "strength": 0.4 },
+    { "id": "plague",     "name": "역병",            "desc": "교역 위축, 전반적 침체.",        "up": ["magic_dust"], "down": ["leather", "iron_ore"], "strength": 0.45 },
+    { "id": "gold_rush",  "name": "황금 작물 열풍",  "desc": "희귀 작물에 투기 자금 유입!",     "up": ["golden_crop", "tomato"], "down": [], "strength": 0.8 },
+    { "id": "stable",     "name": "평온한 시기",     "desc": "시장이 안정적입니다.",            "up": [], "down": [], "strength": 0.0 },
+    { "id": "trade_route","name": "신규 교역로 개척","desc": "전반적 교역 활발, 광물 강세.",   "up": ["iron_ore", "leather", "coal"], "down": [], "strength": 0.5 }
+  ]
+}

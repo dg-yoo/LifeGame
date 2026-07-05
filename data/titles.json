@@ -1,0 +1,24 @@
+{
+  "_comment": "명성(fame)으로 승급하는 작위. 중세 유럽 → 황제 → 신. rank 순서대로 승급. cost는 작위 구매에 드는 골드, fame은 필요 명성.",
+  "titles": [
+    { "id": "commoner",   "name": "평민",       "rank": 0,  "fame": 0,        "cost": 0,         "perk_income": 1.0,  "perk_combat": 1.0 },
+    { "id": "freeman",    "name": "자유민",     "rank": 1,  "fame": 100,      "cost": 200,       "perk_income": 1.03, "perk_combat": 1.02 },
+    { "id": "yeoman",     "name": "향사",       "rank": 2,  "fame": 400,      "cost": 800,       "perk_income": 1.06, "perk_combat": 1.04 },
+    { "id": "esquire",    "name": "종자",       "rank": 3,  "fame": 1000,     "cost": 2500,      "perk_income": 1.1,  "perk_combat": 1.07 },
+    { "id": "knight",     "name": "기사",       "rank": 4,  "fame": 2500,     "cost": 6000,      "perk_income": 1.15, "perk_combat": 1.1 },
+    { "id": "baronet",    "name": "준남작",     "rank": 5,  "fame": 6000,     "cost": 15000,     "perk_income": 1.2,  "perk_combat": 1.14 },
+    { "id": "baron",      "name": "남작",       "rank": 6,  "fame": 14000,    "cost": 38000,     "perk_income": 1.27, "perk_combat": 1.18 },
+    { "id": "viscount",   "name": "자작",       "rank": 7,  "fame": 32000,    "cost": 90000,     "perk_income": 1.35, "perk_combat": 1.23 },
+    { "id": "count",      "name": "백작",       "rank": 8,  "fame": 70000,    "cost": 210000,    "perk_income": 1.45, "perk_combat": 1.29 },
+    { "id": "marquess",   "name": "후작",       "rank": 9,  "fame": 150000,   "cost": 480000,    "perk_income": 1.57, "perk_combat": 1.36 },
+    { "id": "duke",       "name": "공작",       "rank": 10, "fame": 320000,   "cost": 1100000,   "perk_income": 1.72, "perk_combat": 1.45 },
+    { "id": "archduke",   "name": "대공",       "rank": 11, "fame": 680000,   "cost": 2500000,   "perk_income": 1.9,  "perk_combat": 1.55 },
+    { "id": "prince",     "name": "대공/왕자", "rank": 12, "fame": 1400000,  "cost": 5800000,   "perk_income": 2.1,  "perk_combat": 1.67 },
+    { "id": "king",       "name": "국왕",       "rank": 13, "fame": 3000000,  "cost": 13000000,  "perk_income": 2.4,  "perk_combat": 1.82 },
+    { "id": "highking",   "name": "대왕",       "rank": 14, "fame": 6500000,  "cost": 30000000,  "perk_income": 2.8,  "perk_combat": 2.0 },
+    { "id": "emperor",    "name": "황제",       "rank": 15, "fame": 14000000, "cost": 70000000,  "perk_income": 3.3,  "perk_combat": 2.25 },
+    { "id": "highemperor","name": "대황제",     "rank": 16, "fame": 30000000, "cost": 160000000, "perk_income": 4.0,  "perk_combat": 2.6 },
+    { "id": "demigod",    "name": "반신",       "rank": 17, "fame": 65000000, "cost": 380000000, "perk_income": 5.0,  "perk_combat": 3.1 },
+    { "id": "god",        "name": "신",         "rank": 18, "fame": 140000000,"cost": 900000000, "perk_income": 6.5,  "perk_combat": 3.8 }
+  ]
+}

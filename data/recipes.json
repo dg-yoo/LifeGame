@@ -1,0 +1,685 @@
+{
+  "_comment": "대장장이/요리사 제작. inputs=[[itemId, qty]...], output=itemId. job=요구 직업. fame=명품/특이요리 성공 시 명성. quality_item=품질에 따라 가치가 변하는 결과물.",
+  "smithing": [
+    {
+      "id": "make_iron_sword",
+      "name": "강철 검 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "iron_ore",
+          3
+        ],
+        [
+          "coal",
+          2
+        ]
+      ],
+      "output": "iron_sword",
+      "fame": 3
+    },
+    {
+      "id": "make_iron_shield",
+      "name": "강철 방패 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "iron_ore",
+          4
+        ],
+        [
+          "coal",
+          2
+        ]
+      ],
+      "output": "iron_shield",
+      "fame": 3
+    },
+    {
+      "id": "make_knight_blade",
+      "name": "기사검 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "iron_ore",
+          6
+        ],
+        [
+          "mythril",
+          2
+        ],
+        [
+          "coal",
+          4
+        ]
+      ],
+      "output": "knight_blade",
+      "fame": 20,
+      "named_chance": 0.15,
+      "named_fame": 120
+    },
+    {
+      "id": "make_plate_armor",
+      "name": "판금 갑옷 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "iron_ore",
+          8
+        ],
+        [
+          "mythril",
+          1
+        ],
+        [
+          "coal",
+          5
+        ]
+      ],
+      "output": "plate_armor",
+      "fame": 18
+    },
+    {
+      "id": "make_war_hammer",
+      "name": "전쟁 망치 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "iron_ore",
+          5
+        ],
+        [
+          "coal",
+          3
+        ]
+      ],
+      "output": "war_hammer",
+      "fame": 5
+    },
+    {
+      "id": "make_great_axe",
+      "name": "대도끼 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "iron_ore",
+          7
+        ],
+        [
+          "silver_ore",
+          3
+        ],
+        [
+          "coal",
+          4
+        ]
+      ],
+      "output": "great_axe",
+      "fame": 10
+    },
+    {
+      "id": "make_mythril_sword",
+      "name": "미스릴 검 제작",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "mythril",
+          5
+        ],
+        [
+          "coal",
+          6
+        ],
+        [
+          "gemstone",
+          1
+        ]
+      ],
+      "output": "mythril_sword",
+      "fame": 35,
+      "named_chance": 0.12,
+      "named_fame": 200
+    },
+    {
+      "id": "make_dragon_blade",
+      "name": "용아검 단조",
+      "job": "blacksmith",
+      "inputs": [
+        [
+          "dragon_scale",
+          2
+        ],
+        [
+          "mythril",
+          6
+        ],
+        [
+          "ancient_rune",
+          2
+        ]
+      ],
+      "output": "dragon_blade",
+      "fame": 120,
+      "named_chance": 0.1,
+      "named_fame": 500
+    }
+  ],
+  "cooking": [
+    {
+      "id": "cook_bread",
+      "name": "빵 굽기",
+      "job": "cook",
+      "inputs": [
+        [
+          "wheat",
+          2
+        ]
+      ],
+      "output": "bread",
+      "fame": 1
+    },
+    {
+      "id": "cook_stew",
+      "name": "스튜 끓이기",
+      "job": "cook",
+      "inputs": [
+        [
+          "tomato",
+          2
+        ]
+      ],
+      "output": "stew",
+      "fame": 2
+    },
+    {
+      "id": "cook_pie",
+      "name": "파이 굽기",
+      "job": "cook",
+      "inputs": [
+        [
+          "wheat",
+          2
+        ],
+        [
+          "carrot",
+          2
+        ]
+      ],
+      "output": "pie",
+      "fame": 3
+    },
+    {
+      "id": "cook_cake",
+      "name": "케이크 만들기",
+      "job": "cook",
+      "inputs": [
+        [
+          "wheat",
+          3
+        ],
+        [
+          "grape",
+          2
+        ]
+      ],
+      "output": "cake",
+      "fame": 5
+    },
+    {
+      "id": "cook_sushi",
+      "name": "초밥 만들기",
+      "job": "cook",
+      "inputs": [
+        [
+          "fish",
+          3
+        ],
+        [
+          "corn",
+          1
+        ]
+      ],
+      "output": "sushi",
+      "fame": 6
+    },
+    {
+      "id": "cook_feast",
+      "name": "성찬 차리기",
+      "job": "cook",
+      "inputs": [
+        [
+          "pumpkin",
+          2
+        ],
+        [
+          "tomato",
+          2
+        ],
+        [
+          "wheat",
+          2
+        ]
+      ],
+      "output": "feast",
+      "fame": 12,
+      "named_chance": 0.1,
+      "named_fame": 80
+    },
+    {
+      "id": "cook_royal",
+      "name": "왕실 만찬 차리기",
+      "job": "cook",
+      "inputs": [
+        [
+          "sushi",
+          1
+        ],
+        [
+          "cake",
+          1
+        ],
+        [
+          "grape",
+          3
+        ],
+        [
+          "fish",
+          2
+        ]
+      ],
+      "output": "royal_feast",
+      "fame": 40,
+      "named_chance": 0.08,
+      "named_fame": 300
+    },
+    {
+      "id": "cook_salad",
+      "name": "샐러드 만들기",
+      "job": "cook",
+      "inputs": [
+        [
+          "tomato",
+          2
+        ],
+        [
+          "carrot",
+          2
+        ]
+      ],
+      "output": "salad",
+      "fame": 2
+    },
+    {
+      "id": "cook_skewer",
+      "name": "꼬치 굽기",
+      "job": "cook",
+      "inputs": [
+        [
+          "corn",
+          2
+        ],
+        [
+          "herb",
+          1
+        ]
+      ],
+      "output": "skewer",
+      "fame": 3
+    },
+    {
+      "id": "cook_jam",
+      "name": "잼 졸이기",
+      "job": "cook",
+      "inputs": [
+        [
+          "grape",
+          3
+        ]
+      ],
+      "output": "jam",
+      "fame": 3
+    },
+    {
+      "id": "cook_dumpling",
+      "name": "만두 빚기",
+      "job": "cook",
+      "inputs": [
+        [
+          "wheat",
+          2
+        ],
+        [
+          "pumpkin",
+          2
+        ]
+      ],
+      "output": "dumpling",
+      "fame": 5
+    },
+    {
+      "id": "cook_tea",
+      "name": "약초차 끓이기",
+      "job": "cook",
+      "inputs": [
+        [
+          "herb",
+          3
+        ]
+      ],
+      "output": "herb_tea",
+      "fame": 2
+    }
+  ],
+  "alchemy": [
+    {
+      "id": "brew_potion",
+      "name": "물약 조제",
+      "job": "alchemist",
+      "inputs": [
+        [
+          "herb",
+          2
+        ]
+      ],
+      "output": "potion_small",
+      "fame": 1
+    },
+    {
+      "id": "brew_big",
+      "name": "대형 물약 조제",
+      "job": "alchemist",
+      "inputs": [
+        [
+          "herb",
+          4
+        ],
+        [
+          "magic_dust",
+          1
+        ]
+      ],
+      "output": "potion_big",
+      "fame": 3
+    },
+    {
+      "id": "brew_mega",
+      "name": "특대 물약 조제",
+      "job": "alchemist",
+      "inputs": [
+        [
+          "herb",
+          6
+        ],
+        [
+          "magic_dust",
+          3
+        ]
+      ],
+      "output": "potion_mega",
+      "fame": 6
+    },
+    {
+      "id": "brew_mana",
+      "name": "마나 물약 조제",
+      "job": "alchemist",
+      "inputs": [
+        [
+          "magic_dust",
+          3
+        ]
+      ],
+      "output": "mana_potion",
+      "fame": 3
+    },
+    {
+      "id": "brew_elixir",
+      "name": "엘릭서 정제",
+      "job": "alchemist",
+      "inputs": [
+        [
+          "herb",
+          10
+        ],
+        [
+          "magic_dust",
+          6
+        ],
+        [
+          "gemstone",
+          1
+        ]
+      ],
+      "output": "elixir",
+      "fame": 50,
+      "named_chance": 0.1,
+      "named_fame": 250
+    }
+  ],
+  "crops": [
+    {
+      "id": "wheat",
+      "seed_cost": 5,
+      "grow_secs": 20,
+      "yield": [
+        2,
+        4
+      ],
+      "output": "wheat"
+    },
+    {
+      "id": "tomato",
+      "seed_cost": 8,
+      "grow_secs": 30,
+      "yield": [
+        2,
+        4
+      ],
+      "output": "tomato"
+    },
+    {
+      "id": "carrot",
+      "seed_cost": 7,
+      "grow_secs": 25,
+      "yield": [
+        2,
+        4
+      ],
+      "output": "carrot"
+    },
+    {
+      "id": "corn",
+      "seed_cost": 10,
+      "grow_secs": 35,
+      "yield": [
+        2,
+        3
+      ],
+      "output": "corn"
+    },
+    {
+      "id": "grape",
+      "seed_cost": 14,
+      "grow_secs": 45,
+      "yield": [
+        1,
+        3
+      ],
+      "output": "grape"
+    },
+    {
+      "id": "herb",
+      "seed_cost": 6,
+      "grow_secs": 22,
+      "yield": [
+        2,
+        5
+      ],
+      "output": "herb"
+    },
+    {
+      "id": "pumpkin",
+      "seed_cost": 15,
+      "grow_secs": 50,
+      "yield": [
+        1,
+        3
+      ],
+      "output": "pumpkin"
+    },
+    {
+      "id": "golden_crop",
+      "seed_cost": 80,
+      "grow_secs": 120,
+      "yield": [
+        1,
+        2
+      ],
+      "output": "golden_crop",
+      "rare": true,
+      "base_chance": 0.08,
+      "fame": 30
+    }
+  ],
+  "sculpting": [
+    {
+      "id": "carve_stone",
+      "name": "돌 조각상 빚기",
+      "job": "sculptor",
+      "inputs": [
+        [
+          "coal",
+          4
+        ]
+      ],
+      "output": "statue_stone",
+      "fame": 5
+    },
+    {
+      "id": "carve_marble",
+      "name": "대리석상 빚기",
+      "job": "sculptor",
+      "inputs": [
+        [
+          "silver_ore",
+          2
+        ],
+        [
+          "iron_ore",
+          3
+        ]
+      ],
+      "output": "statue_marble",
+      "fame": 12,
+      "named_chance": 0.1,
+      "named_fame": 90
+    },
+    {
+      "id": "carve_jade",
+      "name": "옥 조각상 빚기",
+      "job": "sculptor",
+      "inputs": [
+        [
+          "gemstone",
+          2
+        ],
+        [
+          "silver_ore",
+          2
+        ]
+      ],
+      "output": "statue_jade",
+      "fame": 25,
+      "named_chance": 0.1,
+      "named_fame": 180
+    },
+    {
+      "id": "carve_royal",
+      "name": "황금 군주상 빚기",
+      "job": "sculptor",
+      "inputs": [
+        [
+          "gemstone",
+          5
+        ],
+        [
+          "mythril",
+          2
+        ]
+      ],
+      "output": "statue_royal",
+      "fame": 60,
+      "named_chance": 0.08,
+      "named_fame": 450
+    }
+  ],
+  "painting": [
+    {
+      "id": "paint_landscape",
+      "name": "풍경화 그리기",
+      "job": "painter",
+      "inputs": [
+        [
+          "herb",
+          3
+        ]
+      ],
+      "output": "painting_landscape",
+      "fame": 6
+    },
+    {
+      "id": "paint_still",
+      "name": "정물화 그리기",
+      "job": "painter",
+      "inputs": [
+        [
+          "grape",
+          3
+        ],
+        [
+          "tomato",
+          3
+        ]
+      ],
+      "output": "painting_still",
+      "fame": 10
+    },
+    {
+      "id": "paint_portrait",
+      "name": "초상화 그리기",
+      "job": "painter",
+      "inputs": [
+        [
+          "leather",
+          2
+        ],
+        [
+          "magic_dust",
+          3
+        ]
+      ],
+      "output": "painting_portrait",
+      "fame": 16,
+      "named_chance": 0.1,
+      "named_fame": 120
+    },
+    {
+      "id": "paint_master",
+      "name": "명화 그리기",
+      "job": "painter",
+      "inputs": [
+        [
+          "magic_dust",
+          5
+        ],
+        [
+          "gemstone",
+          2
+        ]
+      ],
+      "output": "painting_master",
+      "fame": 42,
+      "named_chance": 0.1,
+      "named_fame": 320
+    }
+  ]
+}

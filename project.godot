@@ -1,0 +1,51 @@
+; Engine configuration file.
+; LifeGame - 귀여운 애니메이션 풍 라이프 RPG
+; Godot 4.x
+
+config_version=5
+
+[application]
+
+config/name="LifeGame"
+config/description="마을에서 살아가며 직업·전투·경제·작위를 키우는 귀여운 라이프 RPG"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+run/max_fps=60
+config/quit_on_go_back=false
+
+[autoload]
+
+Database="*res://scripts/core/Database.gd"
+Events="*res://scripts/core/Events.gd"
+Player="*res://scripts/core/Player.gd"
+Economy="*res://scripts/core/Economy.gd"
+QuestManager="*res://scripts/core/QuestManager.gd"
+StatsManager="*res://scripts/core/StatsManager.gd"
+Ventures="*res://scripts/core/Ventures.gd"
+PassManager="*res://scripts/core/PassManager.gd"
+SfxManager="*res://scripts/core/SfxManager.gd"
+SaveManager="*res://scripts/core/SaveManager.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=720
+window/size/window_height_override=1280
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation="portrait"
+window/dpi/allow_hidpi=true
+
+[gui]
+
+theme/custom_font="res://assets/fonts/Jua-Regular.ttf"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.96, 0.93, 0.99, 1)
+2d/snap/snap_2d_transforms_to_pixel=true

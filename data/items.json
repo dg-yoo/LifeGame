@@ -1,0 +1,665 @@
+{
+  "_comment": "type: weapon/shield/armor/material/crop/food/consumable/loot. slot: weapon/shield/armor(장비). atk/def/hp 보너스. base_price는 기준가(경제 트렌드로 변동). commodity:true면 시장 거래·투자 대상.",
+  "items": [
+    {
+      "id": "wooden_sword",
+      "name": "나무 검",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 6,
+      "base_price": 40,
+      "emoji": "🗡️"
+    },
+    {
+      "id": "iron_sword",
+      "name": "강철 검",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 18,
+      "base_price": 320,
+      "emoji": "⚔️",
+      "set": "steel"
+    },
+    {
+      "id": "knight_blade",
+      "name": "기사검",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 42,
+      "base_price": 1500,
+      "emoji": "⚔️",
+      "set": "knight"
+    },
+    {
+      "id": "oak_staff",
+      "name": "참나무 지팡이",
+      "type": "weapon",
+      "slot": "weapon",
+      "magic": 10,
+      "base_price": 60,
+      "emoji": "🪄"
+    },
+    {
+      "id": "arcane_staff",
+      "name": "비전 지팡이",
+      "type": "weapon",
+      "slot": "weapon",
+      "magic": 35,
+      "base_price": 1400,
+      "emoji": "🪄"
+    },
+    {
+      "id": "short_bow",
+      "name": "짧은 활",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 12,
+      "crit": 4,
+      "base_price": 180,
+      "emoji": "🏹"
+    },
+    {
+      "id": "wooden_shield",
+      "name": "나무 방패",
+      "type": "shield",
+      "slot": "shield",
+      "def": 5,
+      "base_price": 50,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "iron_shield",
+      "name": "강철 방패",
+      "type": "shield",
+      "slot": "shield",
+      "def": 16,
+      "base_price": 380,
+      "emoji": "🛡️",
+      "set": "steel"
+    },
+    {
+      "id": "tower_shield",
+      "name": "타워 실드",
+      "type": "shield",
+      "slot": "shield",
+      "def": 38,
+      "hp": 60,
+      "base_price": 1700,
+      "emoji": "🛡️",
+      "set": "knight"
+    },
+    {
+      "id": "cloth_armor",
+      "name": "천 갑옷",
+      "type": "armor",
+      "slot": "armor",
+      "def": 4,
+      "hp": 20,
+      "base_price": 70,
+      "emoji": "👕"
+    },
+    {
+      "id": "leather_armor",
+      "name": "가죽 갑옷",
+      "type": "armor",
+      "slot": "armor",
+      "def": 10,
+      "hp": 40,
+      "base_price": 260,
+      "emoji": "🦺"
+    },
+    {
+      "id": "plate_armor",
+      "name": "판금 갑옷",
+      "type": "armor",
+      "slot": "armor",
+      "def": 28,
+      "hp": 120,
+      "base_price": 1900,
+      "emoji": "🥼",
+      "set": "knight"
+    },
+    {
+      "id": "potion_small",
+      "name": "소형 물약",
+      "type": "consumable",
+      "heal": 50,
+      "base_price": 30,
+      "emoji": "🧪"
+    },
+    {
+      "id": "potion_big",
+      "name": "대형 물약",
+      "type": "consumable",
+      "heal": 200,
+      "base_price": 120,
+      "emoji": "🧴"
+    },
+    {
+      "id": "iron_ore",
+      "name": "철광석",
+      "type": "material",
+      "base_price": 25,
+      "commodity": true,
+      "emoji": "🪨"
+    },
+    {
+      "id": "coal",
+      "name": "석탄",
+      "type": "material",
+      "base_price": 18,
+      "commodity": true,
+      "emoji": "⚫"
+    },
+    {
+      "id": "mythril",
+      "name": "미스릴",
+      "type": "material",
+      "base_price": 240,
+      "commodity": true,
+      "emoji": "💎"
+    },
+    {
+      "id": "leather",
+      "name": "가죽",
+      "type": "material",
+      "base_price": 22,
+      "commodity": true,
+      "emoji": "🟫"
+    },
+    {
+      "id": "magic_dust",
+      "name": "마력 가루",
+      "type": "material",
+      "base_price": 60,
+      "commodity": true,
+      "emoji": "✨"
+    },
+    {
+      "id": "wheat",
+      "name": "밀",
+      "type": "crop",
+      "base_price": 12,
+      "commodity": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "tomato",
+      "name": "토마토",
+      "type": "crop",
+      "base_price": 16,
+      "commodity": true,
+      "emoji": "🍅"
+    },
+    {
+      "id": "pumpkin",
+      "name": "호박",
+      "type": "crop",
+      "base_price": 28,
+      "commodity": true,
+      "emoji": "🎃"
+    },
+    {
+      "id": "golden_crop",
+      "name": "황금 작물",
+      "type": "crop",
+      "base_price": 320,
+      "commodity": true,
+      "emoji": "🌟",
+      "rare": true
+    },
+    {
+      "id": "bread",
+      "name": "빵",
+      "type": "food",
+      "heal": 40,
+      "base_price": 20,
+      "emoji": "🍞"
+    },
+    {
+      "id": "stew",
+      "name": "스튜",
+      "type": "food",
+      "heal": 90,
+      "buff_atk": 4,
+      "base_price": 55,
+      "emoji": "🍲"
+    },
+    {
+      "id": "feast",
+      "name": "성찬",
+      "type": "food",
+      "heal": 250,
+      "buff_atk": 12,
+      "buff_def": 8,
+      "base_price": 220,
+      "emoji": "🍱"
+    },
+    {
+      "id": "monster_fang",
+      "name": "몬스터 송곳니",
+      "type": "loot",
+      "base_price": 15,
+      "emoji": "🦷"
+    },
+    {
+      "id": "slime_jelly",
+      "name": "슬라임 젤리",
+      "type": "loot",
+      "base_price": 8,
+      "emoji": "🫧"
+    },
+    {
+      "id": "dragon_scale",
+      "name": "용의 비늘",
+      "type": "loot",
+      "base_price": 5000,
+      "emoji": "🐉",
+      "rare": true
+    },
+    {
+      "id": "mythril_sword",
+      "name": "미스릴 검",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 75,
+      "crit": 5,
+      "base_price": 5200,
+      "emoji": "⚔️"
+    },
+    {
+      "id": "dragon_blade",
+      "name": "용아검",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 140,
+      "crit": 8,
+      "base_price": 24000,
+      "emoji": "🗡️",
+      "rare": true,
+      "set": "dragon"
+    },
+    {
+      "id": "crystal_staff",
+      "name": "수정 지팡이",
+      "type": "weapon",
+      "slot": "weapon",
+      "magic": 80,
+      "base_price": 5000,
+      "emoji": "🪄"
+    },
+    {
+      "id": "archon_staff",
+      "name": "대천사 지팡이",
+      "type": "weapon",
+      "slot": "weapon",
+      "magic": 150,
+      "base_price": 26000,
+      "emoji": "🪄",
+      "rare": true
+    },
+    {
+      "id": "elven_bow",
+      "name": "엘프 장궁",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 55,
+      "crit": 14,
+      "base_price": 4800,
+      "emoji": "🏹"
+    },
+    {
+      "id": "guardian_shield",
+      "name": "수호의 방패",
+      "type": "shield",
+      "slot": "shield",
+      "def": 65,
+      "hp": 150,
+      "base_price": 6000,
+      "emoji": "🛡️",
+      "set": "dragon"
+    },
+    {
+      "id": "dragon_armor",
+      "name": "용린 갑옷",
+      "type": "armor",
+      "slot": "armor",
+      "def": 55,
+      "hp": 300,
+      "base_price": 22000,
+      "emoji": "🐲",
+      "rare": true,
+      "set": "dragon"
+    },
+    {
+      "id": "mage_robe",
+      "name": "대마법사 로브",
+      "type": "armor",
+      "slot": "armor",
+      "def": 22,
+      "hp": 140,
+      "magic": 30,
+      "base_price": 5400,
+      "emoji": "🧥"
+    },
+    {
+      "id": "ancient_rune",
+      "name": "고대 룬",
+      "type": "material",
+      "base_price": 420,
+      "commodity": true,
+      "emoji": "🔯"
+    },
+    {
+      "id": "royal_feast",
+      "name": "왕실 만찬",
+      "type": "food",
+      "heal": 600,
+      "buff_atk": 25,
+      "buff_def": 18,
+      "base_price": 700,
+      "emoji": "🍷"
+    },
+    {
+      "id": "dagger",
+      "name": "단검",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 9,
+      "crit": 6,
+      "base_price": 90,
+      "emoji": "🔪"
+    },
+    {
+      "id": "war_hammer",
+      "name": "전쟁 망치",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 30,
+      "base_price": 700,
+      "emoji": "🔨"
+    },
+    {
+      "id": "rapier",
+      "name": "레이피어",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 24,
+      "crit": 9,
+      "base_price": 900,
+      "emoji": "🤺"
+    },
+    {
+      "id": "great_axe",
+      "name": "대도끼",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 60,
+      "base_price": 2600,
+      "emoji": "🪓"
+    },
+    {
+      "id": "holy_mace",
+      "name": "신성 철퇴",
+      "type": "weapon",
+      "slot": "weapon",
+      "atk": 48,
+      "magic": 20,
+      "base_price": 3200,
+      "emoji": "⚜️"
+    },
+    {
+      "id": "buckler",
+      "name": "버클러",
+      "type": "shield",
+      "slot": "shield",
+      "def": 9,
+      "crit": 3,
+      "base_price": 130,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "kite_shield",
+      "name": "카이트 실드",
+      "type": "shield",
+      "slot": "shield",
+      "def": 26,
+      "hp": 40,
+      "base_price": 900,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "chain_mail",
+      "name": "사슬 갑옷",
+      "type": "armor",
+      "slot": "armor",
+      "def": 18,
+      "hp": 70,
+      "base_price": 800,
+      "emoji": "🥼",
+      "set": "steel"
+    },
+    {
+      "id": "ranger_garb",
+      "name": "레인저 의복",
+      "type": "armor",
+      "slot": "armor",
+      "def": 14,
+      "hp": 60,
+      "crit": 5,
+      "base_price": 1200,
+      "emoji": "🧥"
+    },
+    {
+      "id": "potion_mega",
+      "name": "특대 물약",
+      "type": "consumable",
+      "heal": 600,
+      "base_price": 400,
+      "emoji": "🧪"
+    },
+    {
+      "id": "elixir",
+      "name": "엘릭서",
+      "type": "consumable",
+      "heal": 1500,
+      "base_price": 1500,
+      "emoji": "🍶",
+      "rare": true
+    },
+    {
+      "id": "mana_potion",
+      "name": "마나 물약",
+      "type": "consumable",
+      "mp": 80,
+      "base_price": 90,
+      "emoji": "🔵"
+    },
+    {
+      "id": "gemstone",
+      "name": "보석",
+      "type": "material",
+      "base_price": 350,
+      "commodity": true,
+      "emoji": "💠"
+    },
+    {
+      "id": "silver_ore",
+      "name": "은광석",
+      "type": "material",
+      "base_price": 70,
+      "commodity": true,
+      "emoji": "🪙"
+    },
+    {
+      "id": "herb",
+      "name": "약초",
+      "type": "material",
+      "base_price": 14,
+      "commodity": true,
+      "emoji": "🌿"
+    },
+    {
+      "id": "fish",
+      "name": "생선",
+      "type": "material",
+      "base_price": 20,
+      "commodity": true,
+      "emoji": "🐟"
+    },
+    {
+      "id": "carrot",
+      "name": "당근",
+      "type": "crop",
+      "base_price": 14,
+      "commodity": true,
+      "emoji": "🥕"
+    },
+    {
+      "id": "corn",
+      "name": "옥수수",
+      "type": "crop",
+      "base_price": 18,
+      "commodity": true,
+      "emoji": "🌽"
+    },
+    {
+      "id": "grape",
+      "name": "포도",
+      "type": "crop",
+      "base_price": 24,
+      "commodity": true,
+      "emoji": "🍇"
+    },
+    {
+      "id": "pie",
+      "name": "파이",
+      "type": "food",
+      "heal": 120,
+      "buff_def": 6,
+      "base_price": 70,
+      "emoji": "🥧"
+    },
+    {
+      "id": "cake",
+      "name": "케이크",
+      "type": "food",
+      "heal": 180,
+      "buff_atk": 8,
+      "base_price": 130,
+      "emoji": "🍰"
+    },
+    {
+      "id": "sushi",
+      "name": "초밥",
+      "type": "food",
+      "heal": 160,
+      "buff_atk": 6,
+      "buff_def": 6,
+      "base_price": 150,
+      "emoji": "🍣"
+    },
+    {
+      "id": "salad",
+      "name": "샐러드",
+      "type": "food",
+      "heal": 60,
+      "buff_def": 5,
+      "base_price": 40,
+      "emoji": "🥗"
+    },
+    {
+      "id": "skewer",
+      "name": "꼬치구이",
+      "type": "food",
+      "heal": 70,
+      "buff_atk": 6,
+      "base_price": 60,
+      "emoji": "🍢"
+    },
+    {
+      "id": "jam",
+      "name": "잼",
+      "type": "food",
+      "heal": 50,
+      "mp": 30,
+      "base_price": 45,
+      "emoji": "🍯"
+    },
+    {
+      "id": "dumpling",
+      "name": "만두",
+      "type": "food",
+      "heal": 110,
+      "buff_atk": 5,
+      "buff_def": 5,
+      "base_price": 90,
+      "emoji": "🥟"
+    },
+    {
+      "id": "herb_tea",
+      "name": "약초차",
+      "type": "food",
+      "heal": 40,
+      "mp": 40,
+      "base_price": 35,
+      "emoji": "🍵"
+    },
+    {
+      "id": "statue_stone",
+      "name": "돌 조각상",
+      "type": "treasure",
+      "base_price": 250,
+      "emoji": "🗿"
+    },
+    {
+      "id": "statue_marble",
+      "name": "대리석상",
+      "type": "treasure",
+      "base_price": 1400,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "statue_jade",
+      "name": "옥 조각상",
+      "type": "treasure",
+      "base_price": 4500,
+      "emoji": "💠"
+    },
+    {
+      "id": "statue_royal",
+      "name": "황금 군주상",
+      "type": "treasure",
+      "base_price": 22000,
+      "emoji": "👑"
+    },
+    {
+      "id": "painting_landscape",
+      "name": "풍경화",
+      "type": "treasure",
+      "base_price": 400,
+      "emoji": "🖼️"
+    },
+    {
+      "id": "painting_still",
+      "name": "정물화",
+      "type": "treasure",
+      "base_price": 1100,
+      "emoji": "🍇"
+    },
+    {
+      "id": "painting_portrait",
+      "name": "초상화",
+      "type": "treasure",
+      "base_price": 2600,
+      "emoji": "🧑‍🎨"
+    },
+    {
+      "id": "painting_master",
+      "name": "명화 걸작",
+      "type": "treasure",
+      "base_price": 15000,
+      "emoji": "🎴"
+    }
+  ]
+}

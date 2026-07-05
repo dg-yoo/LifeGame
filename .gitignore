@@ -1,0 +1,22 @@
+# Godot 4
+.godot/
+.import/
+export.cfg
+*.translation
+
+# 키스토어/서명(절대 커밋 금지). export_presets.cfg 템플릿은 추적함.
+*.keystore
+*.jks
+release.cfg
+
+# 빌드 산출물
+build/
+*.apk
+*.aab
+*.exe
+*.pck
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

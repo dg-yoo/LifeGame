@@ -1,0 +1,54 @@
+{
+  "_comment": "tier=상대 난이도. 실제 능력치는 코드에서 플레이어 파워에 맞춰 러버밴딩 스케일됨. named=네임드(명성↑), boss=던전 보스, raid=레이드(드래곤/마족). loot=[아이템id, 드랍확률].",
+  "monsters": [
+    { "id": "slime",     "name": "슬라임",     "tier": 1, "hp": 40,  "atk": 6,  "def": 2,  "gold": [5, 12],   "fame": 1,  "emoji": "🟢", "loot": [["slime_jelly", 0.6]] },
+    { "id": "rat",       "name": "거대 쥐",    "tier": 1, "hp": 30,  "atk": 8,  "def": 1,  "gold": [4, 10],   "fame": 1,  "emoji": "🐀", "loot": [["monster_fang", 0.3]] },
+    { "id": "goblin",    "name": "고블린",     "tier": 2, "hp": 70,  "atk": 14, "def": 5,  "gold": [12, 28],  "fame": 2,  "emoji": "👺", "loot": [["monster_fang", 0.5], ["coal", 0.2]] },
+    { "id": "wolf",      "name": "들개 늑대",  "tier": 2, "hp": 60,  "atk": 18, "def": 4,  "gold": [10, 24],  "fame": 2,  "emoji": "🐺", "loot": [["leather", 0.5]] },
+    { "id": "orc",       "name": "오크",       "tier": 3, "hp": 140, "atk": 26, "def": 10, "gold": [25, 55],  "fame": 4,  "emoji": "👹", "loot": [["iron_ore", 0.4], ["monster_fang", 0.6]] },
+    { "id": "skeleton",  "name": "해골 병사",  "tier": 3, "hp": 110, "atk": 30, "def": 8,  "gold": [22, 50],  "fame": 4,  "emoji": "💀", "loot": [["coal", 0.4]] },
+    { "id": "golem",     "name": "바위 골렘",  "tier": 4, "hp": 320, "atk": 38, "def": 30, "gold": [60, 130], "fame": 8,  "emoji": "🗿", "loot": [["iron_ore", 0.7], ["mythril", 0.1]] },
+    { "id": "harpy",     "name": "하피",       "tier": 4, "hp": 200, "atk": 50, "def": 12, "gold": [55, 120], "fame": 8,  "emoji": "🦅", "loot": [["magic_dust", 0.3]] },
+    { "id": "troll",     "name": "트롤",       "tier": 5, "hp": 500, "atk": 60, "def": 25, "gold": [90, 200], "fame": 12, "emoji": "🧌", "loot": [["leather", 0.6], ["iron_ore", 0.4]] },
+    { "id": "wraith",    "name": "원혼",       "tier": 5, "hp": 380, "atk": 78, "def": 18, "gold": [85, 190], "fame": 12, "emoji": "👻", "loot": [["magic_dust", 0.5], ["ancient_rune", 0.1]] },
+    { "id": "chimera",   "name": "키메라",     "tier": 6, "hp": 900, "atk": 95, "def": 35, "gold": [160, 340], "fame": 18, "emoji": "🦁", "loot": [["mythril", 0.3], ["ancient_rune", 0.2]] },
+
+    { "id": "named_kingslime", "name": "[네임드] 슬라임 군주", "tier": 5, "hp": 600,  "atk": 45,  "def": 20, "gold": [200, 400],  "fame": 40,  "named": true, "emoji": "👑", "loot": [["slime_jelly", 1.0], ["magic_dust", 0.5]] },
+    { "id": "named_orclord",   "name": "[네임드] 오크 군주",   "tier": 6, "hp": 1100, "atk": 80,  "def": 40, "gold": [400, 800],  "fame": 80,  "named": true, "emoji": "👺", "loot": [["mythril", 0.4], ["knight_blade", 0.05]] },
+    { "id": "named_lich",      "name": "[네임드] 리치",       "tier": 7, "hp": 2000, "atk": 130, "def": 55, "gold": [800, 1600], "fame": 160, "named": true, "emoji": "🧙", "loot": [["magic_dust", 1.0], ["arcane_staff", 0.05]] },
+
+    { "id": "named_chimera_queen", "name": "[네임드] 키메라 여왕", "tier": 7, "hp": 2400, "atk": 140, "def": 60, "gold": [900, 1800], "fame": 180, "named": true, "emoji": "🦁", "loot": [["ancient_rune", 0.6], ["mythril_sword", 0.05]] },
+
+    { "id": "boss_minotaur",   "name": "미궁의 미노타우로스", "tier": 6, "hp": 1500, "atk": 90,  "def": 45, "gold": [500, 1000], "fame": 100, "boss": true, "emoji": "🐂", "loot": [["mythril", 0.6], ["plate_armor", 0.08]] },
+    { "id": "boss_demon_knight","name": "타락한 데몬 나이트",  "tier": 9, "hp": 5000, "atk": 200, "def": 90, "gold": [2500, 5000], "fame": 400, "boss": true, "emoji": "🗡️", "loot": [["dragon_scale", 0.4], ["ancient_rune", 0.8], ["dragon_blade", 0.04]] },
+    { "id": "boss_wyvern",     "name": "심연의 와이번",       "tier": 8, "hp": 3200, "atk": 160, "def": 70, "gold": [1500, 3000],"fame": 280, "boss": true, "emoji": "🦖", "loot": [["dragon_scale", 0.3], ["mythril", 0.8]] },
+
+    { "id": "raid_dragon",  "name": "전설의 화염룡 이그니스", "tier": 10, "hp": 30000, "atk": 320, "def": 120, "gold": [10000, 25000], "fame": 2000, "raid": true, "emoji": "🐲", "loot": [["dragon_scale", 1.0], ["dragon_scale", 0.8]] },
+    { "id": "raid_demon",   "name": "마계의 대공 발록",       "tier": 11, "hp": 45000, "atk": 420, "def": 150, "gold": [18000, 40000], "fame": 3500, "raid": true, "emoji": "😈", "loot": [["dragon_scale", 0.8], ["mythril", 1.0]] },
+
+    { "id": "bat",       "name": "동굴 박쥐",  "tier": 1, "hp": 25,  "atk": 9,  "def": 1,  "gold": [4, 9],    "fame": 1,  "emoji": "🦇", "loot": [["leather", 0.2]] },
+    { "id": "bee",       "name": "왕벌",       "tier": 1, "hp": 22,  "atk": 11, "def": 0,  "gold": [5, 11],   "fame": 1,  "emoji": "🐝", "loot": [["magic_dust", 0.1]] },
+    { "id": "boar",      "name": "멧돼지",     "tier": 2, "hp": 90,  "atk": 16, "def": 6,  "gold": [12, 26],  "fame": 2,  "emoji": "🐗", "loot": [["leather", 0.6]] },
+    { "id": "spider",    "name": "독거미",     "tier": 2, "hp": 65,  "atk": 20, "def": 3,  "gold": [11, 25],  "fame": 2,  "emoji": "🕷️", "loot": [["magic_dust", 0.2]] },
+    { "id": "mushroom",  "name": "버섯괴물",   "tier": 3, "hp": 130, "atk": 22, "def": 12, "gold": [22, 48],  "fame": 4,  "emoji": "🍄", "loot": [["slime_jelly", 0.5]] },
+    { "id": "imp",       "name": "임프",       "tier": 3, "hp": 100, "atk": 28, "def": 7,  "gold": [24, 52],  "fame": 4,  "emoji": "👿", "loot": [["magic_dust", 0.4]] },
+    { "id": "ghoul",     "name": "구울",       "tier": 4, "hp": 230, "atk": 44, "def": 14, "gold": [50, 110], "fame": 7,  "emoji": "🧟", "loot": [["monster_fang", 0.7]] },
+    { "id": "treant",    "name": "트렌트",     "tier": 5, "hp": 560, "atk": 52, "def": 30, "gold": [95, 210], "fame": 12, "emoji": "🌳", "loot": [["leather", 0.5], ["ancient_rune", 0.1]] },
+    { "id": "yeti",      "name": "예티",       "tier": 6, "hp": 850, "atk": 88, "def": 32, "gold": [150, 320], "fame": 17, "emoji": "❄️", "loot": [["mythril", 0.25]] },
+    { "id": "manticore", "name": "맨티코어",   "tier": 7, "hp": 1300,"atk": 120,"def": 48, "gold": [260, 540], "fame": 24, "emoji": "🦂", "loot": [["ancient_rune", 0.3], ["mythril", 0.4]] },
+    { "id": "fox",       "name": "여우",       "tier": 2, "hp": 55,  "atk": 17, "def": 3,  "gold": [10, 24],  "fame": 2,  "emoji": "🦊", "loot": [["leather", 0.4], ["herb", 0.3]] },
+    { "id": "scorpion",  "name": "전갈",       "tier": 3, "hp": 120, "atk": 27, "def": 9,  "gold": [24, 50],  "fame": 4,  "emoji": "🦂", "loot": [["coal", 0.3]] },
+    { "id": "ice_wolf",  "name": "서리늑대",   "tier": 5, "hp": 480, "atk": 58, "def": 22, "gold": [95, 200], "fame": 12, "emoji": "🐺", "loot": [["leather", 0.6], ["silver_ore", 0.3]] },
+    { "id": "lava_imp",  "name": "용암 임프",  "tier": 6, "hp": 700, "atk": 92, "def": 28, "gold": [150, 320],"fame": 17, "emoji": "👹", "loot": [["coal", 0.6], ["magic_dust", 0.4]] },
+    { "id": "crystal_golem","name": "수정 골렘","tier": 6, "hp": 1100,"atk": 70, "def": 55, "gold": [170, 360],"fame": 18, "emoji": "💎", "loot": [["gemstone", 0.5], ["mythril", 0.3]] },
+
+    { "id": "named_spider_matron", "name": "[네임드] 거미 여왕",   "tier": 5, "hp": 800,  "atk": 60,  "def": 28, "gold": [300, 600],   "fame": 50,  "named": true, "emoji": "🕷️", "loot": [["magic_dust", 1.0], ["leather", 0.8]] },
+    { "id": "named_frost_giant",   "name": "[네임드] 서리 거인",   "tier": 8, "hp": 3600, "atk": 175, "def": 80, "gold": [1400, 2800], "fame": 240, "named": true, "emoji": "🧊", "loot": [["mythril", 0.8], ["guardian_shield", 0.05]] },
+
+    { "id": "boss_kraken",     "name": "심해의 크라켄",       "tier": 7, "hp": 2600, "atk": 130, "def": 55, "gold": [1100, 2200], "fame": 220, "boss": true, "emoji": "🐙", "loot": [["ancient_rune", 0.7], ["mythril", 0.6]] },
+    { "id": "boss_phoenix",    "name": "불사조 페닉스",       "tier": 9, "hp": 4500, "atk": 210, "def": 75, "gold": [3000, 6000], "fame": 450, "boss": true, "emoji": "🦅", "loot": [["dragon_scale", 0.5], ["archon_staff", 0.04]] },
+
+    { "id": "raid_titan",   "name": "태초의 거신 타이탄",     "tier": 12, "hp": 70000, "atk": 520, "def": 200, "gold": [35000, 80000], "fame": 6000, "raid": true, "emoji": "🗿", "loot": [["dragon_scale", 1.0], ["ancient_rune", 1.0], ["dragon_armor", 0.1]] },
+    { "id": "raid_god",     "name": "타락한 신 카오스",       "tier": 14, "hp": 150000,"atk": 800, "def": 300, "gold": [80000, 200000],"fame": 15000,"raid": true, "emoji": "🌌", "loot": [["dragon_scale", 1.0], ["dragon_blade", 0.1], ["archon_staff", 0.1]] }
+  ]
+}

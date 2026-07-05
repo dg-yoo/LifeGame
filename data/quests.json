@@ -1,0 +1,22 @@
+{
+  "_comment": "퀘스트(의뢰) 템플릿. type: kill(아무거나 처치)/kill_named(네임드 처치)/earn(골드 획득)/craft(제작)/gather(수확)/fame(명성 도달). count=목표치. 보상은 골드/명성/SP. 매일 보드에서 3개가 갱신된다.",
+  "quests": [
+    { "id": "q_kill_easy",   "type": "kill",       "name": "마을 주변 정화",   "desc": "몬스터 %d마리 처치", "count": 3,   "gold": 80,    "fame": 5,   "sp": 1 },
+    { "id": "q_kill_mid",    "type": "kill",       "name": "토벌 의뢰",        "desc": "몬스터 %d마리 처치", "count": 8,   "gold": 250,   "fame": 12,  "sp": 2 },
+    { "id": "q_kill_named",  "type": "kill_named", "name": "현상금 사냥",      "desc": "네임드 %d마리 처치", "count": 1,   "gold": 500,   "fame": 40,  "sp": 3 },
+    { "id": "q_earn_small",  "type": "earn",       "name": "장사 수완",        "desc": "%dG 벌기",          "count": 500,  "gold": 100,   "fame": 4,   "sp": 1 },
+    { "id": "q_earn_big",    "type": "earn",       "name": "큰손의 자질",      "desc": "%dG 벌기",          "count": 5000, "gold": 800,   "fame": 20,  "sp": 2 },
+    { "id": "q_craft",       "type": "craft",      "name": "장인의 주문",      "desc": "물건 %d개 제작",    "count": 3,   "gold": 200,   "fame": 10,  "sp": 2 },
+    { "id": "q_gather",      "type": "gather",     "name": "수확의 계절",      "desc": "작물 %d개 수확",    "count": 10,  "gold": 150,   "fame": 6,   "sp": 1 },
+    { "id": "q_fame",        "type": "fame",       "name": "명성을 떨쳐라",    "desc": "누적 명성 %d 달성", "count": 1000, "gold": 600,   "fame": 0,   "sp": 3 },
+    { "id": "q_kill_big",    "type": "kill",       "name": "대규모 토벌",      "desc": "몬스터 %d마리 처치", "count": 25,  "gold": 1200,  "fame": 40,  "sp": 4 },
+    { "id": "q_named_hunt",  "type": "kill_named", "name": "전설 추적",        "desc": "네임드 %d마리 처치", "count": 3,   "gold": 2000,  "fame": 120, "sp": 5 },
+    { "id": "q_craft_big",   "type": "craft",      "name": "대량 생산",        "desc": "물건 %d개 제작",    "count": 10,  "gold": 800,   "fame": 30,  "sp": 4 },
+    { "id": "q_gather_big",  "type": "gather",     "name": "대풍작",           "desc": "작물 %d개 수확",    "count": 40,  "gold": 700,   "fame": 24,  "sp": 3 },
+    { "id": "q_earn_huge",   "type": "earn",       "name": "거상의 길",        "desc": "%dG 벌기",          "count": 50000,"gold": 5000,  "fame": 80,  "sp": 5 },
+    { "id": "q_kill_huge",   "type": "kill",       "name": "백마리 토벌",      "desc": "몬스터 %d마리 처치", "count": 100, "gold": 6000,  "fame": 120, "sp": 6 },
+    { "id": "q_craft_master","type": "craft",      "name": "공방의 하루",      "desc": "물건 %d개 제작",    "count": 25,  "gold": 4000,  "fame": 80,  "sp": 5 },
+    { "id": "q_gather_huge", "type": "gather",     "name": "풍요의 들녘",      "desc": "작물 %d개 수확",    "count": 100, "gold": 3500,  "fame": 60,  "sp": 4 },
+    { "id": "q_fame_high",   "type": "fame",       "name": "대륙의 명사",      "desc": "누적 명성 %d 달성", "count": 50000,"gold": 12000, "fame": 0,   "sp": 7 }
+  ]
+}

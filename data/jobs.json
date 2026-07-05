@@ -1,0 +1,978 @@
+{
+  "_comment": "직업은 언제든 전환 가능. 직업별 숙련도(proficiency)가 따로 쌓이고, 숙련도가 높을수록 해당 직업 효율 보너스. 스킬은 레벨 제한 없음(무한). 효과는 체감(로그) 곡선으로 밸런스. effect 키: atk,def,hp,mp,magic,crit,heal,taunt,gather,craft,cook,charm,invest,price 등.",
+  "jobs": [
+    {
+      "id": "knight",
+      "name": "기사",
+      "category": "combat",
+      "emoji": "🛡️",
+      "desc": "균형 잡힌 근접 전사. 방어와 공격 모두 안정적.",
+      "skills": [
+        {
+          "id": "kn_slash",
+          "name": "강타",
+          "tier": 0,
+          "effect": "atk",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "공격력 증가"
+        },
+        {
+          "id": "kn_guard",
+          "name": "방어 태세",
+          "tier": 0,
+          "effect": "def",
+          "per_level": 3,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "방어력 증가"
+        },
+        {
+          "id": "kn_vital",
+          "name": "강인함",
+          "tier": 1,
+          "effect": "hp",
+          "per_level": 18,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "최대 체력 증가",
+          "req": "kn_guard"
+        },
+        {
+          "id": "kn_crit",
+          "name": "급소 찌르기",
+          "tier": 1,
+          "effect": "crit",
+          "per_level": 0.6,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "치명타 확률(%)",
+          "req": "kn_slash"
+        },
+        {
+          "id": "kn_master",
+          "name": "검술 통달",
+          "tier": 2,
+          "effect": "atk",
+          "per_level": 7,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "공격력 대폭 증가",
+          "req": "kn_crit"
+        },
+        {
+          "id": "kn_aura",
+          "name": "검기",
+          "tier": 2,
+          "effect": "atk",
+          "per_level": 5,
+          "sp_base": 6,
+          "sp_growth": 1.24,
+          "desc": "검에 기를 둘러 공격력 증가 + 전투 스킬",
+          "req": "kn_master"
+        },
+        {
+          "id": "kn_force",
+          "name": "검강",
+          "tier": 3,
+          "effect": "atk",
+          "per_level": 9,
+          "sp_base": 9,
+          "sp_growth": 1.28,
+          "desc": "검기를 응축한 강력한 일격",
+          "req": "kn_aura"
+        }
+      ]
+    },
+    {
+      "id": "mage",
+      "name": "마법사",
+      "category": "combat",
+      "emoji": "🔮",
+      "desc": "강력한 원소 마법. 종이장갑이지만 화력이 높다.",
+      "skills": [
+        {
+          "id": "mg_bolt",
+          "name": "마력탄",
+          "tier": 0,
+          "effect": "magic",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "마법 공격력 증가"
+        },
+        {
+          "id": "mg_mana",
+          "name": "마나 순환",
+          "tier": 0,
+          "effect": "mp",
+          "per_level": 12,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "최대 마나 증가"
+        },
+        {
+          "id": "mg_fire",
+          "name": "화염 폭발",
+          "tier": 1,
+          "effect": "magic",
+          "per_level": 8,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "마법 공격력 증가",
+          "req": "mg_bolt"
+        },
+        {
+          "id": "mg_focus",
+          "name": "집중",
+          "tier": 1,
+          "effect": "crit",
+          "per_level": 0.8,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "치명타 확률(%)",
+          "req": "mg_mana"
+        },
+        {
+          "id": "mg_arch",
+          "name": "대마법",
+          "tier": 2,
+          "effect": "magic",
+          "per_level": 12,
+          "sp_base": 7,
+          "sp_growth": 1.26,
+          "desc": "마법 공격력 대폭 증가",
+          "req": "mg_fire"
+        }
+      ]
+    },
+    {
+      "id": "elementalist",
+      "name": "정령사",
+      "category": "combat",
+      "emoji": "🌪️",
+      "desc": "정령과 계약해 다채로운 속성 공격과 보조를 한다.",
+      "skills": [
+        {
+          "id": "el_summon",
+          "name": "정령 소환",
+          "tier": 0,
+          "effect": "magic",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "마법 공격력 증가"
+        },
+        {
+          "id": "el_wind",
+          "name": "바람의 가호",
+          "tier": 0,
+          "effect": "crit",
+          "per_level": 0.5,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "치명타 확률(%)"
+        },
+        {
+          "id": "el_earth",
+          "name": "대지의 비호",
+          "tier": 1,
+          "effect": "def",
+          "per_level": 4,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "방어력 증가",
+          "req": "el_wind"
+        },
+        {
+          "id": "el_water",
+          "name": "물의 치유",
+          "tier": 1,
+          "effect": "heal",
+          "per_level": 6,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "회복량 증가",
+          "req": "el_summon"
+        },
+        {
+          "id": "el_avatar",
+          "name": "정령왕 현신",
+          "tier": 2,
+          "effect": "magic",
+          "per_level": 11,
+          "sp_base": 7,
+          "sp_growth": 1.26,
+          "desc": "마법 공격력 대폭 증가",
+          "req": "el_water"
+        }
+      ]
+    },
+    {
+      "id": "archer",
+      "name": "궁수",
+      "category": "combat",
+      "emoji": "🏹",
+      "desc": "원거리에서 높은 치명타로 적을 제압.",
+      "skills": [
+        {
+          "id": "ar_aim",
+          "name": "정조준",
+          "tier": 0,
+          "effect": "atk",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "공격력 증가"
+        },
+        {
+          "id": "ar_eye",
+          "name": "매의 눈",
+          "tier": 0,
+          "effect": "crit",
+          "per_level": 1.0,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "치명타 확률(%)"
+        },
+        {
+          "id": "ar_rapid",
+          "name": "속사",
+          "tier": 1,
+          "effect": "atk",
+          "per_level": 6,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "공격력 증가",
+          "req": "ar_aim"
+        },
+        {
+          "id": "ar_pierce",
+          "name": "관통사격",
+          "tier": 2,
+          "effect": "crit",
+          "per_level": 1.4,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "치명타 확률 대폭 증가",
+          "req": "ar_rapid"
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "name": "수호기사(탱커)",
+      "category": "combat",
+      "emoji": "🪖",
+      "desc": "도발과 막대한 체력으로 파티를 지킨다.",
+      "skills": [
+        {
+          "id": "tk_hp",
+          "name": "거인의 피",
+          "tier": 0,
+          "effect": "hp",
+          "per_level": 30,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "최대 체력 증가"
+        },
+        {
+          "id": "tk_taunt",
+          "name": "도발",
+          "tier": 0,
+          "effect": "taunt",
+          "per_level": 2,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "어그로 수치 증가"
+        },
+        {
+          "id": "tk_wall",
+          "name": "철벽",
+          "tier": 1,
+          "effect": "def",
+          "per_level": 6,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "방어력 증가",
+          "req": "tk_hp"
+        },
+        {
+          "id": "tk_fortress",
+          "name": "불멸 요새",
+          "tier": 2,
+          "effect": "hp",
+          "per_level": 60,
+          "sp_base": 7,
+          "sp_growth": 1.26,
+          "desc": "최대 체력 대폭 증가",
+          "req": "tk_wall"
+        }
+      ]
+    },
+    {
+      "id": "healer",
+      "name": "힐러",
+      "category": "support",
+      "emoji": "✨",
+      "desc": "아군을 회복시키고 상태를 보조.",
+      "skills": [
+        {
+          "id": "hl_heal",
+          "name": "치유의 빛",
+          "tier": 0,
+          "effect": "heal",
+          "per_level": 8,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "회복량 증가"
+        },
+        {
+          "id": "hl_mana",
+          "name": "신성한 마나",
+          "tier": 0,
+          "effect": "mp",
+          "per_level": 14,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "최대 마나 증가"
+        },
+        {
+          "id": "hl_bless",
+          "name": "축복",
+          "tier": 1,
+          "effect": "def",
+          "per_level": 3,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "방어력 증가",
+          "req": "hl_heal"
+        },
+        {
+          "id": "hl_resur",
+          "name": "재생의 기적",
+          "tier": 2,
+          "effect": "heal",
+          "per_level": 16,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "회복량 대폭 증가",
+          "req": "hl_bless"
+        }
+      ]
+    },
+    {
+      "id": "bard",
+      "name": "음유시인",
+      "category": "support",
+      "emoji": "🎵",
+      "desc": "노래로 아군을 강화하고 매력으로 더 좋은 거래를 끌어낸다.",
+      "skills": [
+        {
+          "id": "bd_song",
+          "name": "용기의 노래",
+          "tier": 0,
+          "effect": "atk",
+          "per_level": 3,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "공격력 증가"
+        },
+        {
+          "id": "bd_charm",
+          "name": "매혹",
+          "tier": 0,
+          "effect": "charm",
+          "per_level": 1.5,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "거래 가격 우대(%)"
+        },
+        {
+          "id": "bd_lull",
+          "name": "자장가",
+          "tier": 1,
+          "effect": "heal",
+          "per_level": 5,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "회복량 증가",
+          "req": "bd_song"
+        },
+        {
+          "id": "bd_epic",
+          "name": "영웅 서사시",
+          "tier": 2,
+          "effect": "charm",
+          "per_level": 2.5,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "거래 우대 대폭 증가",
+          "req": "bd_charm"
+        }
+      ]
+    },
+    {
+      "id": "blacksmith",
+      "name": "대장장이",
+      "category": "production",
+      "emoji": "⚒️",
+      "desc": "재료로 무기·방어구를 제작. 명품을 만들면 명성이 오른다.",
+      "skills": [
+        {
+          "id": "bs_forge",
+          "name": "단조",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "bs_temper",
+          "name": "담금질",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "bs_save",
+          "name": "재료 절약",
+          "tier": 1,
+          "effect": "thrift",
+          "per_level": 1.0,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "재료 소모 감소(%)",
+          "req": "bs_forge"
+        },
+        {
+          "id": "bs_master",
+          "name": "명장의 손길",
+          "tier": 2,
+          "effect": "craft",
+          "per_level": 9,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "제작 품질 대폭 증가",
+          "req": "bs_temper"
+        }
+      ]
+    },
+    {
+      "id": "farmer",
+      "name": "농부",
+      "category": "production",
+      "emoji": "🌾",
+      "desc": "작물을 재배해 판매. 특이 작물 재배에 성공하면 명성이 오른다.",
+      "skills": [
+        {
+          "id": "fm_green",
+          "name": "초록 손",
+          "tier": 0,
+          "effect": "gather",
+          "per_level": 6,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "수확량 증가(%)"
+        },
+        {
+          "id": "fm_speed",
+          "name": "속성 재배",
+          "tier": 0,
+          "effect": "speed",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "성장 속도 증가(%)"
+        },
+        {
+          "id": "fm_rare",
+          "name": "품종 개량",
+          "tier": 1,
+          "effect": "rare",
+          "per_level": 1.2,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "희귀 작물 확률(%)",
+          "req": "fm_green"
+        },
+        {
+          "id": "fm_master",
+          "name": "대농",
+          "tier": 2,
+          "effect": "gather",
+          "per_level": 12,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "수확량 대폭 증가",
+          "req": "fm_rare"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "name": "요리사",
+      "category": "production",
+      "emoji": "🍳",
+      "desc": "재료로 요리를 만들어 능력치 버프와 수익을 얻는다.",
+      "skills": [
+        {
+          "id": "ck_cook",
+          "name": "조리",
+          "tier": 0,
+          "effect": "cook",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "요리 품질 증가(%)"
+        },
+        {
+          "id": "ck_flavor",
+          "name": "풍미",
+          "tier": 0,
+          "effect": "cook",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "요리 품질 증가(%)"
+        },
+        {
+          "id": "ck_buff",
+          "name": "원기 회복식",
+          "tier": 1,
+          "effect": "heal",
+          "per_level": 7,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "요리 회복 효과 증가",
+          "req": "ck_cook"
+        },
+        {
+          "id": "ck_master",
+          "name": "철의 요리사",
+          "tier": 2,
+          "effect": "cook",
+          "per_level": 10,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "요리 품질 대폭 증가",
+          "req": "ck_buff"
+        }
+      ]
+    },
+    {
+      "id": "merchant",
+      "name": "상인",
+      "category": "support",
+      "emoji": "💰",
+      "desc": "시세를 읽고 투자·거래로 부를 쌓는다.",
+      "skills": [
+        {
+          "id": "mc_haggle",
+          "name": "흥정",
+          "tier": 0,
+          "effect": "price",
+          "per_level": 1.2,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "거래 가격 우대(%)"
+        },
+        {
+          "id": "mc_sense",
+          "name": "시세 감각",
+          "tier": 0,
+          "effect": "invest",
+          "per_level": 1.5,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "투자 수익 보정(%)"
+        },
+        {
+          "id": "mc_network",
+          "name": "상단 네트워크",
+          "tier": 1,
+          "effect": "income",
+          "per_level": 1.0,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "전체 수입 증가(%)",
+          "req": "mc_haggle"
+        },
+        {
+          "id": "mc_tycoon",
+          "name": "거상",
+          "tier": 2,
+          "effect": "invest",
+          "per_level": 3.0,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "투자 수익 대폭 증가",
+          "req": "mc_sense"
+        }
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "도적",
+      "category": "combat",
+      "emoji": "🗡️",
+      "desc": "그림자에서 급소를 노린다. 높은 치명타와 한 방.",
+      "skills": [
+        {
+          "id": "rg_stab",
+          "name": "기습",
+          "tier": 0,
+          "effect": "atk",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "공격력 증가"
+        },
+        {
+          "id": "rg_eye",
+          "name": "약점 간파",
+          "tier": 0,
+          "effect": "crit",
+          "per_level": 1.1,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "치명타 확률(%)"
+        },
+        {
+          "id": "rg_poison",
+          "name": "맹독 도포",
+          "tier": 1,
+          "effect": "atk",
+          "per_level": 7,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "공격력 증가",
+          "req": "rg_stab"
+        },
+        {
+          "id": "rg_shadow",
+          "name": "그림자 일격",
+          "tier": 2,
+          "effect": "crit",
+          "per_level": 1.8,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "치명타 대폭 증가",
+          "req": "rg_poison"
+        }
+      ]
+    },
+    {
+      "id": "paladin",
+      "name": "성기사",
+      "category": "combat",
+      "emoji": "⚜️",
+      "desc": "신성한 힘으로 싸우며 스스로를 치유하는 만능 전사.",
+      "skills": [
+        {
+          "id": "pl_smite",
+          "name": "심판",
+          "tier": 0,
+          "effect": "atk",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "공격력 증가"
+        },
+        {
+          "id": "pl_aura",
+          "name": "수호 오라",
+          "tier": 0,
+          "effect": "def",
+          "per_level": 4,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "방어력 증가"
+        },
+        {
+          "id": "pl_lay",
+          "name": "치유의 손길",
+          "tier": 1,
+          "effect": "heal",
+          "per_level": 9,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "회복량 증가",
+          "req": "pl_aura"
+        },
+        {
+          "id": "pl_divine",
+          "name": "신의 가호",
+          "tier": 2,
+          "effect": "hp",
+          "per_level": 40,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "최대 체력 대폭 증가",
+          "req": "pl_lay"
+        }
+      ]
+    },
+    {
+      "id": "alchemist",
+      "name": "연금술사",
+      "category": "production",
+      "emoji": "⚗️",
+      "desc": "재료를 정제해 물약과 폭탄을 만든다. 가끔 기적의 영약을 만든다.",
+      "skills": [
+        {
+          "id": "al_brew",
+          "name": "조합",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "al_bomb",
+          "name": "폭탄 제조",
+          "tier": 0,
+          "effect": "magic",
+          "per_level": 5,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "마법 공격력 증가"
+        },
+        {
+          "id": "al_potent",
+          "name": "고농축",
+          "tier": 1,
+          "effect": "heal",
+          "per_level": 8,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "회복량 증가",
+          "req": "al_brew"
+        },
+        {
+          "id": "al_elixir",
+          "name": "현자의 돌",
+          "tier": 2,
+          "effect": "craft",
+          "per_level": 10,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "제작 품질 대폭 증가",
+          "req": "al_potent"
+        }
+      ]
+    },
+    {
+      "id": "miner",
+      "name": "광부",
+      "category": "production",
+      "emoji": "⛏️",
+      "desc": "광맥을 캐 광물을 모은다. 가끔 희귀 광물·보석을 발견한다.",
+      "skills": [
+        {
+          "id": "mn_dig",
+          "name": "채굴",
+          "tier": 0,
+          "effect": "gather",
+          "per_level": 6,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "채굴량 증가(%)"
+        },
+        {
+          "id": "mn_str",
+          "name": "곡괭이 단련",
+          "tier": 0,
+          "effect": "hp",
+          "per_level": 16,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "최대 체력 증가"
+        },
+        {
+          "id": "mn_vein",
+          "name": "광맥 탐지",
+          "tier": 1,
+          "effect": "rare",
+          "per_level": 1.4,
+          "sp_base": 4,
+          "sp_growth": 1.22,
+          "desc": "희귀 광물 확률(%)",
+          "req": "mn_dig"
+        },
+        {
+          "id": "mn_master",
+          "name": "대광부",
+          "tier": 2,
+          "effect": "gather",
+          "per_level": 13,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "채굴량 대폭 증가",
+          "req": "mn_vein"
+        }
+      ]
+    },
+    {
+      "id": "dancer",
+      "name": "무희",
+      "category": "support",
+      "emoji": "💃",
+      "desc": "매혹적인 춤으로 적을 홀리고 거래에서 우대를 받는다.",
+      "skills": [
+        {
+          "id": "dn_step",
+          "name": "현란한 스텝",
+          "tier": 0,
+          "effect": "crit",
+          "per_level": 0.8,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "치명타 확률(%)"
+        },
+        {
+          "id": "dn_charm",
+          "name": "매혹의 춤",
+          "tier": 0,
+          "effect": "charm",
+          "per_level": 1.6,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "거래 가격 우대(%)"
+        },
+        {
+          "id": "dn_veil",
+          "name": "베일 댄스",
+          "tier": 1,
+          "effect": "def",
+          "per_level": 4,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "방어력 증가",
+          "req": "dn_step"
+        },
+        {
+          "id": "dn_finale",
+          "name": "대향연",
+          "tier": 2,
+          "effect": "charm",
+          "per_level": 2.8,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "거래 우대 대폭 증가",
+          "req": "dn_charm"
+        }
+      ]
+    },
+    {
+      "id": "sculptor",
+      "name": "조각사",
+      "category": "production",
+      "emoji": "🗿",
+      "desc": "돌과 보석으로 조각상을 빚는다. 걸작은 큰 명성을 준다.",
+      "skills": [
+        {
+          "id": "sc_carve",
+          "name": "조각",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "sc_chisel",
+          "name": "정교한 끌질",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "sc_muse",
+          "name": "예술혼",
+          "tier": 1,
+          "effect": "charm",
+          "per_level": 1.2,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "거래 우대(%)",
+          "req": "sc_carve"
+        },
+        {
+          "id": "sc_master",
+          "name": "거장의 손길",
+          "tier": 2,
+          "effect": "craft",
+          "per_level": 9,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "제작 품질 대폭 증가",
+          "req": "sc_chisel"
+        }
+      ]
+    },
+    {
+      "id": "painter",
+      "name": "화가",
+      "category": "production",
+      "emoji": "🎨",
+      "desc": "붓으로 명화를 그린다. 걸작은 경매장에서 큰 값을 받는다.",
+      "skills": [
+        {
+          "id": "pt_sketch",
+          "name": "스케치",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 5,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "pt_color",
+          "name": "채색",
+          "tier": 0,
+          "effect": "craft",
+          "per_level": 4,
+          "sp_base": 2,
+          "sp_growth": 1.18,
+          "desc": "제작 품질 증가(%)"
+        },
+        {
+          "id": "pt_muse",
+          "name": "영감",
+          "tier": 1,
+          "effect": "charm",
+          "per_level": 1.2,
+          "sp_base": 3,
+          "sp_growth": 1.2,
+          "desc": "거래 우대(%)",
+          "req": "pt_sketch"
+        },
+        {
+          "id": "pt_master",
+          "name": "거장의 화필",
+          "tier": 2,
+          "effect": "craft",
+          "per_level": 9,
+          "sp_base": 6,
+          "sp_growth": 1.25,
+          "desc": "제작 품질 대폭 증가",
+          "req": "pt_color"
+        }
+      ]
+    }
+  ]
+}

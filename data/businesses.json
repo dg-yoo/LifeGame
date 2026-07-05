@@ -1,0 +1,22 @@
+{
+  "_comment": "사업/운영권. 운영권을 사고 관리인을 채용하면 매일 자동 생산하고, 마트에 등록하면 NPC가 랜덤하게 사간다. 관리인 능력(eff)이 생산량을 좌우.",
+  "managers": [
+    { "tier": "견습 관리인", "icon": "🧑", "eff": 1.0, "cost": 2000 },
+    { "tier": "숙련 관리인", "icon": "🧑‍🌾", "eff": 1.7, "cost": 12000 },
+    { "tier": "전문 경영인", "icon": "🧑‍💼", "eff": 2.6, "cost": 60000 },
+    { "tier": "전설의 거상", "icon": "🧙", "eff": 4.0, "cost": 300000 }
+  ],
+  "ventures": [
+    { "id": "wheat_farm",  "name": "밀 농장",     "icon": "🌾", "cost": 6000,    "produce": "wheat",    "base_out": 5, "rank": 1 },
+    { "id": "veg_farm",    "name": "채소 농장",   "icon": "🍅", "cost": 18000,   "produce": "tomato",   "base_out": 4, "rank": 2 },
+    { "id": "carrot_farm", "name": "당근밭",      "icon": "🥕", "cost": 30000,   "produce": "carrot",   "base_out": 4, "rank": 3 },
+    { "id": "herb_garden", "name": "약초밭",      "icon": "🌿", "cost": 45000,   "produce": "herb",     "base_out": 3, "rank": 4 },
+    { "id": "corn_farm",   "name": "옥수수밭",    "icon": "🌽", "cost": 70000,   "produce": "corn",     "base_out": 4, "rank": 4 },
+    { "id": "orchard",     "name": "포도 과수원", "icon": "🍇", "cost": 120000,  "produce": "grape",    "base_out": 3, "rank": 5 },
+    { "id": "pumpkin_farm","name": "호박 농장",   "icon": "🎃", "cost": 180000,  "produce": "pumpkin",  "base_out": 3, "rank": 6 },
+    { "id": "bakery",      "name": "빵집",        "icon": "🍞", "cost": 260000,  "produce": "bread",    "base_out": 4, "rank": 6 },
+    { "id": "mine_claim",  "name": "철광 채굴권", "icon": "⛏️", "cost": 400000,  "produce": "iron_ore", "base_out": 3, "rank": 8 },
+    { "id": "silver_mine", "name": "은광 채굴권", "icon": "🪙", "cost": 900000,  "produce": "silver_ore","base_out": 2, "rank": 10 },
+    { "id": "gem_mine",    "name": "보석 광산",   "icon": "💎", "cost": 3000000, "produce": "gemstone", "base_out": 2, "rank": 12 }
+  ]
+}
